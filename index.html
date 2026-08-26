@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خياط المتميز نور | Al-Mutamayyiz Noor Tailoring</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --accent-gold: #d97706;
+            --accent-gold-hover: #b45309;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #334155;
+            --star-active: #fbbf24;
+            --star-inactive: #475569;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1.25rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+
+        .brand-header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1.25rem;
+        }
+
+        .brand-name-ar {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            margin-bottom: 0.25rem;
+        }
+
+        .brand-name-en {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-family: 'Inter', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .headline {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .subheadline {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 1.75rem;
+        }
+
+        .star-rating {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            direction: ltr;
+        }
+
+        .star-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            outline: none;
+            padding: 0.25rem;
+            transition: transform 0.15s ease;
+        }
+
+        .star-btn:active {
+            transform: scale(0.9);
+        }
+
+        .star-icon {
+            width: 40px;
+            height: 40px;
+            fill: var(--star-inactive);
+            transition: fill 0.2s ease;
+        }
+
+        .star-btn.active .star-icon {
+            fill: var(--star-active);
+        }
+
+        .action-section {
+            display: none;
+            animation: fadeIn 0.3s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn-primary {
+            width: 100%;
+            background: linear-gradient(135deg, var(--accent-gold) 0%, #b45309 100%);
+            color: #ffffff;
+            border: none;
+            padding: 1rem 1.25rem;
+            font-size: 1.05rem;
+            font-weight: 700;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3);
+            transition: transform 0.15s ease, background 0.2s ease;
+            font-family: inherit;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-subtext {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 400;
+            margin-top: 0.25rem;
+            opacity: 0.9;
+        }
+
+        .form-group {
+            text-align: right;
+            margin-bottom: 1.25rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--text-light);
+        }
+
+        .form-label span {
+            color: var(--text-muted);
+            font-weight: 400;
+            font-size: 0.75rem;
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            background: #0f172a;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 0.85rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            border-color: var(--accent-gold);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .footer-note {
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="brand-header">
+            <div class="brand-name-ar">خياط المتميز نور</div>
+            <div class="brand-name-en">Al-Mutamayyiz Noor Tailors</div>
+        </div>
+
+        <div class="headline">كيف كانت تجربتك معنا اليوم؟</div>
+        <div class="subheadline">How was your experience with us today?</div>
+
+        <div class="star-rating" id="starRating">
+            <button type="button" class="star-btn" data-value="1" aria-label="1 Star">
+                <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="2" aria-label="2 Stars">
+                <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="3" aria-label="3 Stars">
+                <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="4" aria-label="4 Stars">
+                <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="5" aria-label="5 Stars">
+                <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </button>
+        </div>
+
+        <!-- 4-5 Stars: Direct to your Google Maps Page -->
+        <div class="action-section" id="googleSection">
+            <a href="https://www.google.com/maps/place/%D8%AE%D9%8A%D8%A7%D8%B7+%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%8A%D8%B2+%D9%86%D9%88%D8%B1%E2%80%AD/@24.5654184,46.6991951,17z/data=!4m16!1m7!3m6!1s0x3e2f0f46fb7316d1:0x598b59c7ef6dd43a!2sshifa!8m2!3d24.5735011!4d46.6824808!16s%2Fg%2F11hdxcqkq4!3m7!1s0x3e2f0fb29b596797:0x38f2f0f0ba871097!8m2!3d24.5641288!4d46.6991816!9m1!1b1!16s%2Fg%2F11hdcmky6n!5m1!1e1" target="_blank" class="btn-primary">
+                شاركنا تجربتك
+                <span class="btn-subtext">Share your experience</span>
+            </a>
+        </div>
+
+        <!-- 1-3 Stars: Private WhatsApp Feedback Form -->
+        <div class="action-section" id="feedbackSection">
+            <form id="whatsappForm">
+                <div class="form-group">
+                    <label class="form-label">الاسم الكامل <span>/ Full Name</span></label>
+                    <input type="text" id="custName" class="form-input" placeholder="أدخل اسمك" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">رقم الهاتف <span>/ Phone Number</span></label>
+                    <input type="tel" id="custPhone" class="form-input" placeholder="05XXXXXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">ملاحظاتك للتطوير <span>/ Your Feedback</span></label>
+                    <textarea id="custFeedback" class="form-textarea" placeholder="أخبرنا بما يمكننا تحسينه..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    أخبرنا بما يمكننا تحسينه
+                    <span class="btn-subtext">Give us feedback on what should we improve</span>
+                </button>
+            </form>
+        </div>
+
+        <div class="footer-note">
+            نشكرك على مساعدتنا في تقديم أفضل خدمة خياطة دائماً<br>
+            Thank you for helping us improve our tailoring services
+        </div>
+    </div>
+
+    <script>
+        const OWNER_WHATSAPP_NUMBER = "966599209177"; 
+
+        const starBtns = document.querySelectorAll('.star-btn');
+        const googleSection = document.getElementById('googleSection');
+        const feedbackSection = document.getElementById('feedbackSection');
+        const whatsappForm = document.getElementById('whatsappForm');
+        let selectedRating = 0;
+
+        starBtns.forEach((btn, index) => {
+            btn.addEventListener('click', () => {
+                selectedRating = index + 1;
+                
+                starBtns.forEach((b, i) => {
+                    if (i < selectedRating) {
+                        b.classList.add('active');
+                    } else {
+                        b.classList.remove('active');
+                    }
+                });
+
+                if (selectedRating >= 4) {
+                    feedbackSection.style.display = 'none';
+                    googleSection.style.display = 'block';
+                } else {
+                    googleSection.style.display = 'none';
+                    feedbackSection.style.display = 'block';
+                }
+            });
+        });
+
+        whatsappForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const feedback = document.getElementById('custFeedback').value.trim();
+
+            const message = encodeURIComponent(
+                `*ملاحظة تقييم جديدة - خياط المتميز نور*\n\n` +
+                `*التقييم:* ${selectedRating} / 5 stars\n` +
+                `*الاسم:* ${name}\n` +
+                `*رقم الهاتف:* ${phone}\n` +
+                `*الملاحظات:* ${feedback}`
+            );
+
+            const whatsappUrl = `https://wa.me/${OWNER_WHATSAPP_NUMBER}?text=${message}`;
+            
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
